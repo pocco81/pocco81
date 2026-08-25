@@ -9,7 +9,7 @@ _Software Engineer - Full Stack, UI/UX & DevOps_
     <img align="left" alt="Icon orb animation" src="./assets/icon-orb-animation.gif">
 </picture>
 
-<ul align="right">
+<ul align="left">
     <li><strong>Frontend</strong>: React • HTML5 • CSS3 • JSX/TSX • SASS • Tailwind • Redux • Vite • NPM<br />
         <kbd><i>SPA/MPA</i></kbd> <kbd><i>Web Accessibility</i></kbd> <kbd><i>SEO Optimization</i></kbd> <kbd><i>Design Systems</i></kbd> <kbd><i>CORS &amp; CSP</i></kbd> <kbd><i>WCAG</i></kbd>
     </li>
