@@ -29,7 +29,8 @@ const ICON_SLUGS = [
 	"linux",
 ]
 
-const CANVAS_SIZE = 400
+const CANVAS_WIDTH = 400
+const CANVAS_HEIGHT = 450
 const SPHERE_RADIUS = 175
 const BASE_ICON_SIZE = 65 // this affects the size of the rendered
 const CDN_ICON_SIZE = 800 // this affects the quality of the rendered icons
@@ -79,11 +80,11 @@ async function renderOrbGif() {
 	const images = await loadIcons(ICON_SLUGS)
 	const points = createSpherePoints(images)
 
-	const canvas = createCanvas(CANVAS_SIZE, CANVAS_SIZE)
+	const canvas = createCanvas(CANVAS_WIDTH, CANVAS_HEIGHT)
 	const ctx = canvas.getContext("2d")
 
 	// setup GIF encoder and write stream
-	const encoder = new GIFEncoder(CANVAS_SIZE, CANVAS_SIZE)
+	const encoder = new GIFEncoder(CANVAS_WIDTH, CANVAS_HEIGHT)
 	const writeStream = fs.createWriteStream(OUTPUT_FILE)
 
 	// promise that resolves when the file is fully written to disk
@@ -101,7 +102,7 @@ async function renderOrbGif() {
 	console.log("Rendering frames...")
 
 	for (let frame = 0; frame < TOTAL_FRAMES; frame++) {
-		ctx.clearRect(0, 0, CANVAS_SIZE, CANVAS_SIZE)
+		ctx.clearRect(0, 0, CANVAS_WIDTH, CANVAS_HEIGHT)
 
 		const angleY = (frame / TOTAL_FRAMES) * Math.PI * 2
 		const tiltX = 0.2
@@ -123,8 +124,8 @@ async function renderOrbGif() {
 			const scale = 0.4 + depthFactor * 0.7
 			const alpha = 0.25 + depthFactor * 0.75
 
-			const screenX = CANVAS_SIZE / 2 + p.x * SPHERE_RADIUS
-			const screenY = CANVAS_SIZE / 2 + p.y * SPHERE_RADIUS
+			const screenX = CANVAS_WIDTH / 2 + p.x * SPHERE_RADIUS
+			const screenY = CANVAS_HEIGHT / 2 + p.y * SPHERE_RADIUS
 			const drawSize = BASE_ICON_SIZE * scale
 
 			ctx.save()
