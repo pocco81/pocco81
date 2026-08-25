@@ -1,1 +1,1 @@
-[![GitFut Card](https://gitfut.com/pocco81)](https://gitfut.com/pocco81)
+[![GitFut Card](https://gitfut.com/pocco81/opengraph-image)](https://gitfut.com/pocco81)
