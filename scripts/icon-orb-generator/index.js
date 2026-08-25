@@ -30,7 +30,7 @@ const ICON_SLUGS = [
 ]
 
 const CANVAS_WIDTH = 400
-const CANVAS_HEIGHT = 470
+const CANVAS_HEIGHT = 480
 const SPHERE_RADIUS = 175
 const BASE_ICON_SIZE = 65 // this affects the size of the rendered
 const CDN_ICON_SIZE = 800 // this affects the quality of the rendered icons
