@@ -1,0 +1,14 @@
+{
+	"name": "icon-orb-generator",
+	"version": "1.0.0",
+	"description": "Generate a spinning orb given a list of dev icons",
+	"main": "index.js",
+	"scripts": {
+		"start": "node index.js"
+	},
+	"type": "commonjs",
+	"dependencies": {
+		"@napi-rs/canvas": "^1.0.8",
+		"gifencoder": "^2.0.1"
+	}
+}
