@@ -12,22 +12,22 @@ _Software Engineer - Full Stack, UI/UX & DevOps_
 
 <ul align="left">
     <li><strong>Frontend</strong>: React • HTML5 • CSS3 • JSX/TSX • SASS • Tailwind • Redux • Vite • NPM<br />
-        <kbd>SPA/MPA</kbd> <kbd>Web Accessibility</kbd> <kbd>SEO Optimization</kbd> <kbd>Design Systems</kbd> <kbd>CORS &amp; CSP</kbd> <kbd>WCAG</kbd>
+        <kbd><i>SPA/MPA</i></kbd> <kbd><i>Web Accessibility</i></kbd> <kbd><i>SEO Optimization</i></kbd> <kbd><i>Design Systems</i></kbd> <kbd><i>CORS &amp; CSP</i></kbd> <kbd><i>WCAG</i></kbd>
     </li>
     <br />
     <li><strong>Backend</strong>: Node.js • Express.js • Fastify • PostgreSQL • Redis • GraphQL • Drizzle<br />
-        <kbd>REST APIs</kbd> <kbd>Authentication</kbd> <kbd>Schema Design</kbd> <kbd>SSE</kbd> <kbd>WebSockets</kbd> <kbd>ORM</kbd>
+        <kbd><i>REST APIs</i></kbd> <kbd><i>Authentication</i></kbd> <kbd><i>Schema Design</i></kbd> <kbd><i>SSE</i></kbd> <kbd><i>WebSockets</i></kbd> <kbd><i>ORM</i></kbd>
     </li>
     <br />
     <li><strong>DevOps</strong>: Docker • GitHub Actions • AWS<br />
-        <kbd>CI/CD</kbd> <kbd>Containerization</kbd> <kbd>IaC</kbd> <kbd>Automation</kbd>
+        <kbd><i>CI/CD</i></kbd> <kbd><i>Containerization</i></kbd> <kbd><i>IaC</i></kbd> <kbd><i>Automation</i></kbd>
     </li>
     <br />
     <li><strong>UI/UX Design</strong>: Figma • Excalidraw<br />
-        <kbd>Branding</kbd> <kbd>Wireframing</kbd> <kbd>User Journey</kbd>
+        <kbd><i>Branding</i></kbd> <kbd><i>Wireframing</i></kbd> <kbd><i>User Journey</i></kbd>
     </li>
     <br />
     <li><strong>Low-level and Tooling</strong>: Linux • Python • C • Make • Lua • Git • Bash<br />
-        <kbd>Scripting</kbd> <kbd>Automation</kbd> <kbd>Compilation</kbd> <kbd>CLI/TUI</kbd>
+        <kbd><i>Scripting</i></kbd> <kbd><i>Automation</i></kbd> <kbd><i>Compilation</i></kbd> <kbd><i>CLI/TUI</i></kbd>
     </li>
 </ul>
