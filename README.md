@@ -11,9 +11,19 @@ _Software Engineer - Full Stack, UI/UX & DevOps_
 <br />
 
 <ul align="left">
-  <li><strong>Frontend</strong>: React • HTML5 • CSS3 • JSX/TSX • Vite</li>
-  <li><strong>Backend</strong>: Node.js • PostgreSQL • MySQL</li>
-  <li><strong>DevOps</strong>: Docker • GitHub Actions</li>
-  <li><strong>UI/UX Design</strong>: Figma • Excalidraw</li>
-  <li><strong>Low-level and Tooling</strong>: Linux • Python • C • Make • Lua • Git • Bash</li>
+    <li><strong>Frontend</strong>: React • HTML5 • CSS3 • JSX/TSX • SASS • Tailwind • Redux • Vite • NPM
+        <br /><em>SPA/MPA • Web Accessibility • SEO Optimization • Design Systems • CORS &amp; CSP • WCAG</em>
+    </li>
+    <li><strong>Backend</strong>: Node.js • Express.js • Fastify • PostgreSQL • Redis • GraphQL • Drizzle
+        <br /><em>REST APIs • Authentication • Schema Design • SSE • WebSockets • ORM</em>
+    </li>
+    <li><strong>DevOps</strong>: Docker • GitHub Actions • AWS
+        <br /><em>CI/CD • Containerization • IaC • Automation</em>
+    </li>
+    <li><strong>UI/UX Design</strong>: Figma • Excalidraw
+        <br /><em>Branding • Wireframing • User Journey</em>
+    </li>
+    <li><strong>Low-level &amp; Tooling</strong>: Linux • Python • C • Make • Lua • Git • Bash
+        <br /><em>Scripting • Automation • Compilation • CLI/TUI</em>
+    </li>
 </ul>
