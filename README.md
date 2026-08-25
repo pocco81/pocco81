@@ -6,10 +6,10 @@ _Software Engineer - Full Stack, UI/UX & DevOps_
 <p align="left">Detail-oriented developer with over five years of open source experience creating user-friendly web apps and system tooling. Focused on usability, visual clarity, and clean, functional design.</p>
 
 <picture>
-    <img align="left" alt="Icon orb animation" src="./assets/icon-orb-animation.gif" vspace="24" hspace="4">
+    <img align="left" alt="Icon orb animation" src="./assets/icon-orb-animation.gif" width="420">
 </picture>
 
-<ul align="left">
+<ul align="right">
     <li><strong>Frontend</strong>: React • HTML5 • CSS3 • JSX/TSX • SASS • Tailwind • Redux • Vite • NPM<br />
         <kbd><i>SPA/MPA</i></kbd> <kbd><i>Web Accessibility</i></kbd> <kbd><i>SEO Optimization</i></kbd> <kbd><i>Design Systems</i></kbd> <kbd><i>CORS &amp; CSP</i></kbd> <kbd><i>WCAG</i></kbd>
     </li>
