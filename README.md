@@ -6,7 +6,7 @@ _Software Engineer - Full Stack, UI/UX & DevOps_
 <p align="left">Detail-oriented developer with over five years of open source experience creating user-friendly web apps and system tooling. Focused on usability, visual clarity, and clean, functional design.</p>
 
 <picture>
-    <img align="left" alt="Icon orb animation" src="./assets/icon-orb-animation.gif">
+    <img align="left" alt="Icon orb animation" src="./assets/icon-orb-animation.gif" vspace="24" hspace="4">
 </picture>
 
 <ul align="left">
@@ -26,8 +26,3 @@ _Software Engineer - Full Stack, UI/UX & DevOps_
         <kbd><i>Scripting</i></kbd> <kbd><i>Automation</i></kbd> <kbd><i>Compilation</i></kbd> <kbd><i>CLI/TUI</i></kbd>
     </li>
 </ul>
-
-<br />
-<br />
-<br />
-<br />
