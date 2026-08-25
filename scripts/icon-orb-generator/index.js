@@ -29,8 +29,8 @@ const ICON_SLUGS = [
 	"linux",
 ]
 
-const CANVAS_SIZE = 600
-const SPHERE_RADIUS = 200
+const CANVAS_SIZE = 400
+const SPHERE_RADIUS = 175
 const BASE_ICON_SIZE = 65 // this affects the size of the rendered
 const CDN_ICON_SIZE = 800 // this affects the quality of the rendered icons
 const TOTAL_FRAMES = 90
