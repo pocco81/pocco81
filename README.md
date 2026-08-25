@@ -8,8 +8,6 @@ _Software Engineer - Full Stack, UI/UX & DevOps_
 <picture>
     <img align="left" alt="Icon orb animation" src="./assets/icon-orb-animation.gif">
 </picture>
-<br />
-<br />
 
 <ul align="left">
     <li><strong>Frontend</strong>: React • HTML5 • CSS3 • JSX/TSX • SASS • Tailwind • Redux • Vite • NPM<br />
@@ -28,3 +26,5 @@ _Software Engineer - Full Stack, UI/UX & DevOps_
         <kbd><i>Scripting</i></kbd> <kbd><i>Automation</i></kbd> <kbd><i>Compilation</i></kbd> <kbd><i>CLI/TUI</i></kbd>
     </li>
 </ul>
+
+<br />
