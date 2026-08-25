@@ -11,19 +11,23 @@ _Software Engineer - Full Stack, UI/UX & DevOps_
 <br />
 
 <ul align="left">
-    <li><strong>Frontend</strong>: React • HTML5 • CSS3 • JSX/TSX • SASS • Tailwind • Redux • Vite • NPM
-        <br /><em>SPA/MPA • Web Accessibility • SEO Optimization • Design Systems • CORS &amp; CSP • WCAG</em>
+    <li><strong>Frontend</strong>: React • HTML5 • CSS3 • JSX/TSX • SASS • Tailwind • Redux • Vite • NPM<br />
+        <kbd>SPA/MPA</kbd> <kbd>Web Accessibility</kbd> <kbd>SEO Optimization</kbd> <kbd>Design Systems</kbd> <kbd>CORS &amp; CSP</kbd> <kbd>WCAG</kbd>
     </li>
-    <li><strong>Backend</strong>: Node.js • Express.js • Fastify • PostgreSQL • Redis • GraphQL • Drizzle
-        <br /><em>REST APIs • Authentication • Schema Design • SSE • WebSockets • ORM</em>
+    <br />
+    <li><strong>Backend</strong>: Node.js • Express.js • Fastify • PostgreSQL • Redis • GraphQL • Drizzle<br />
+        <kbd>REST APIs</kbd> <kbd>Authentication</kbd> <kbd>Schema Design</kbd> <kbd>SSE</kbd> <kbd>WebSockets</kbd> <kbd>ORM</kbd>
     </li>
-    <li><strong>DevOps</strong>: Docker • GitHub Actions • AWS
-        <br /><em>CI/CD • Containerization • IaC • Automation</em>
+    <br />
+    <li><strong>DevOps</strong>: Docker • GitHub Actions • AWS<br />
+        <kbd>CI/CD</kbd> <kbd>Containerization</kbd> <kbd>IaC</kbd> <kbd>Automation</kbd>
     </li>
-    <li><strong>UI/UX Design</strong>: Figma • Excalidraw
-        <br /><em>Branding • Wireframing • User Journey</em>
+    <br />
+    <li><strong>UI/UX Design</strong>: Figma • Excalidraw<br />
+        <kbd>Branding</kbd> <kbd>Wireframing</kbd> <kbd>User Journey</kbd>
     </li>
-    <li><strong>Low-level &amp; Tooling</strong>: Linux • Python • C • Make • Lua • Git • Bash
-        <br /><em>Scripting • Automation • Compilation • CLI/TUI</em>
+    <br />
+    <li><strong>Low-level and Tooling</strong>: Linux • Python • C • Make • Lua • Git • Bash<br />
+        <kbd>Scripting</kbd> <kbd>Automation</kbd> <kbd>Compilation</kbd> <kbd>CLI/TUI</kbd>
     </li>
 </ul>
