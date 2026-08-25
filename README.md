@@ -4,3 +4,8 @@
 
 _Software Engineer - Full Stack, UI/UX & DevOps_
 <br />
+
+<picture>
+    <img align="left" alt="Icon orb animation" src="./assets/icon-orb-animation.gif">
+</picture>
+<br />
