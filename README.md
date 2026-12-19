@@ -1,3 +1,5 @@
+![Banner](assets/banner.svg)
+
 # Pocco - Product Engineer
 
 <p align="left">
