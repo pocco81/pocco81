@@ -8,7 +8,7 @@
 
 Systems Engineer from the National University of Colombia with a UI/UX Specialization from the University of Michigan and 7+ years of open source experience, bringing genuine care to how products are shaped and built.
 
-📬 [pocco451@gmail.com](mailto:pocco451@gmail.com) · 🐈‍⬛ [github.com/pocco81](https://github.com/pocco81) · 💬 [reddit.com/u/pocco81](https://reddit.com/u/pocco81) · 📍 Available for Work
+📬 [pocco451@gmail.com](mailto:pocco451@gmail.com) · 💬 [reddit.com/u/pocco81](https://reddit.com/u/pocco81) · 📍 Available for Work
 
 ---
 
